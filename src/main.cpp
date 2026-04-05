@@ -2,6 +2,12 @@
 #include <string_view>
 #include "menu.h"
 
+/*
+TODO: 
+- implement the ability to upgrade units
+- add a new setting for random damage based on poisson distribution
+*/
+
 int main()
 {
     // display a welcome message every time the user runs the program

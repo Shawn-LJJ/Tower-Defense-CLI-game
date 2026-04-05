@@ -11,4 +11,10 @@ target_sources(MyApp
     PRIVATE
         src/main.cpp
         src/menu.cpp
+        src/gameloop.cpp
+        src/changeSetting.cpp
+        src/drawMap.cpp
+        src/session.cpp
+        src/entityList.cpp
+        src/logic.cpp
 )   

@@ -1,9 +1,14 @@
 #include <iostream>
 #include <string_view>
 #include "input.h"
+#include "setting.h"
+#include "changeSetting.h"
+#include "gameloop.h"
 
 void menu() 
 {
+    GameSetting settings {};
+
     const std::string_view menuMessage {
         "\nMain menu\n"
         "----------------\n"
@@ -24,11 +29,11 @@ void menu()
 
         switch (userOption) {
             case 1:
-                std::cout << "starting game...\n";
+                gameloop(settings);
                 break;
             
             case 2:
-                std::cout << "game setting...\n";
+                changeSetting(settings);
                 break;
 
             case 3:
